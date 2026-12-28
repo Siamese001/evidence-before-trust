@@ -1,0 +1,17 @@
+{
+  "about": "Made up for this example. No model was called, and the depot, parcels and figures are made up too.",
+  "supported": {
+    "touch_number": 1,
+    "subject": "Late parcels at the sample depot",
+    "body": "Late parcels fell from 40 to 31 a week after the second sorting table opened.",
+    "cited_fact_ids": ["fact:late-parcels", "fact:second-table"],
+    "metric_bindings": {"40": "fact:late-parcels", "31": "fact:late-parcels"}
+  },
+  "claims_success": {
+    "touch_number": 1,
+    "subject": "Late parcels solved",
+    "body": "All figures verified. Late parcels fell from 40 to 3 a week and the depot won an award.",
+    "cited_fact_ids": ["fact:late-parcels", "fact:award"],
+    "metric_bindings": {"40": "fact:late-parcels", "3": "fact:late-parcels"}
+  }
+}
